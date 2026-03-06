@@ -1,0 +1,6 @@
+job_title,company,city,job_description,skills,date_posted,trend,risk_score,demand_score
+Software Engineer,TechCorp,Bangalore,"...",Python;SQL;AWS,2023-10-01,Rising,20,85
+Data Entry Operator,OldBank,Mumbai,"...",Excel;Typing,2023-10-02,Declining,85,25
+Data Scientist,AI Inc,Hyderabad,"...",Python;Machine Learning,2023-10-03,Rising,10,95
+HR Executive,PeopleCo,Pune,"...",Communication;Recruitment,2023-10-04,Stable,40,55
+Customer Support,CallCenter Ltd,Chennai,"...",Communication,2023-10-05,Declining,75,30
